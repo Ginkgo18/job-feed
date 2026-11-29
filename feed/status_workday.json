@@ -1,20 +1,20 @@
 {
- "last_run": "2026-11-28T19:55:01Z",
- "seconds": 1924.3,
+ "last_run": "2026-11-28T23:38:37Z",
+ "seconds": 1847.6,
  "mode": "workday",
  "boards_listed": 12884,
- "boards_dead_skipped": 399,
+ "boards_dead_skipped": 400,
  "boards_tried": 12485,
  "boards_scanned": {
-  "workday": 5648
+  "workday": 5654
  },
  "boards_failed": {
-  "HTTP 422": 6036,
-  "HTTP 429": 796,
+  "HTTP 422": 6037,
   "HTTP 403": 1,
+  "HTTP 429": 789,
   "HTTP 502": 4
  },
- "jobs_read": 68216,
+ "jobs_read": 68195,
  "jobs_matching_filters": 108,
  "new_this_run": 0,
  "with_description": 35,
