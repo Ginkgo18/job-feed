@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 0,
+"cursor": 5658,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -6469,7 +6469,6 @@
 "workday:pattersoncompanies|wd1|pdco": 1,
 "workday:pbjcal|wd5|jobsquest": 1,
 "workday:pbv|wd1|external": 1,
-"workday:pbv|wd503|external": 2,
 "workday:pcaobus|wd1|pcaob": 1,
 "workday:peckham|wd5|pex15": 1,
 "workday:peckham|wd5|team-member": 1,
@@ -12647,6 +12646,7 @@
 "workday:hss|wd1|hss_careers:/job/New-York-NY/Program-Coordinator--Community-Benefit_JR2026-106520": "2026-11-04T19:57:31Z",
 "workday:humana|wd5|humana_external_career_site:/job/Remote-Nationwide/IT-Project-Manager-Cybersecurity_R-435371": "2026-11-05T19:52:16Z",
 "workday:humana|wd5|humana_external_career_site:/job/Remote-Nationwide/Project-Manager--Sponsorships---Experiential_R-434737": "2026-11-06T19:16:46Z",
+"workday:independencepetgroup|wd12|careers:/job/Remote-USA/Operations-Implementation-Specialist_JR103184": "2026-12-02T10:43:45Z",
 "workday:ingenovishealth|wd1|ingenovishealth:/job/Maitland/Onboarding-Coordinator_JR1813": "2026-11-04T19:57:31Z",
 "workday:ing|wd3|icsgblcor:/job/New-York/Contractor--Technology-Project-Manager---Business-Analyst_REQ-10125275": "2026-11-24T22:19:14Z",
 "workday:integer|wd1|external:/job/Remote---United-States/IT-Project-Manager-1_R36548": "2026-11-04T19:57:31Z",
