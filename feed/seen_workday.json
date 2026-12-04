@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 10269,
+"cursor": 3631,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -12595,6 +12595,7 @@
 "workday:fox|wd1|domestic:/job/New-York-New-York-USA/Program---Project-Manager--Human-Resources_R50033857": "2026-11-04T20:14:04Z",
 "workday:fox|wd1|domestic:/job/USA--NY---New-York---37-W-28th-St/Ad-Operations-Coordinator--Red-Seat-Ventures_R50034257": "2026-11-05T19:52:16Z",
 "workday:freseniusglobal|wd3|fk_careers:/job/United-States-of-America-Remote/Technical-Implementation-Specialist_R-01030325": "2026-11-04T19:57:31Z",
+"workday:fullsteam|wd1|external:/job/Remote---US/Implementation-Specialist_JR102317": "2026-12-04T20:41:56Z",
 "workday:fullsteam|wd1|external:/job/Remote---US/Onboarding-Specialist_JR102343": "2026-11-10T01:29:01Z",
 "workday:fullsteam|wd1|external:/job/US-GA-Remote/Implementation-Specialist_JR102316": "2026-11-04T20:14:04Z",
 "workday:gdit|wd5|external_career_site:/job/Any-Location--Remote/Enterprise-Training-Project-Manager_RQ231407-1": "2026-11-17T01:51:03Z",
