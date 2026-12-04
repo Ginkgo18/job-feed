@@ -1,24 +1,22 @@
 {
- "last_run": "2026-12-04T10:20:30Z",
- "seconds": 106.3,
+ "last_run": "2026-12-04T19:14:59Z",
+ "seconds": 75.2,
  "mode": "fast",
  "boards_listed": 16052,
- "boards_dead_skipped": 6788,
- "boards_tried": 9268,
+ "boards_dead_skipped": 6795,
+ "boards_tried": 9264,
  "boards_scanned": {
-  "greenhouse": 999,
-  "lever": 1777,
-  "ashby": 2454
+  "greenhouse": 1241,
+  "lever": 1780,
+  "ashby": 2453
  },
  "boards_failed": {
-  "HTTP 404": 14,
-  "HTTP 429": 4021,
-  "HTTP 502": 2,
-  "TimeoutError": 1
+  "HTTP 404": 15,
+  "HTTP 429": 3775
  },
- "jobs_read": 136803,
- "jobs_matching_filters": 288,
+ "jobs_read": 145439,
+ "jobs_matching_filters": 293,
  "new_this_run": 2,
- "with_description": 31,
- "in_feed": 31
+ "with_description": 32,
+ "in_feed": 32
 }
