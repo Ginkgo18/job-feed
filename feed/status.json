@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-06T08:57:49Z",
- "seconds": 70.4,
+ "last_run": "2026-12-06T17:59:27Z",
+ "seconds": 67.1,
  "mode": "fast",
  "boards_listed": 16052,
  "boards_dead_skipped": 6804,
@@ -14,8 +14,8 @@
   "HTTP 429": 4018,
   "HTTP 404": 1
  },
- "jobs_read": 136054,
- "jobs_matching_filters": 285,
+ "jobs_read": 135988,
+ "jobs_matching_filters": 284,
  "new_this_run": 0,
  "with_description": 32,
  "in_feed": 32
