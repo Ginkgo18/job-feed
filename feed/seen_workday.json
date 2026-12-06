@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 3231,
+"cursor": 9255,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -12710,6 +12710,7 @@
 "workday:onehealthineers|wd3|shsjb:/job/MLV-LB/Cross-Border-Mobility-Operations-Coordinator-NAM_R-31500-1": "2026-11-05T19:52:16Z",
 "workday:owensminor|wd1|omcareers:/job/Remote---US/Project-Manager_REQ_26_33347": "2026-11-04T19:57:31Z",
 "workday:oxfordcorp|wd108|oxford_careers:/job/Georgia-Remote/Delivery-Coordinator_R26_00288": "2026-11-09T22:15:08Z",
+"workday:pacelabs|wd108|careers:/job/HQ---Remote-MN/AI-Enablement-Manager_JR263430": "2026-12-05T23:59:21Z",
 "workday:pacelabs|wd108|careers:/job/PAS---Remote-PA/Client-Project-Manager-1_JR263039": "2026-11-07T17:43:50Z",
 "workday:palig|wd5|palig:/job/US-Remote/Project-Manager---Finance---Accounting--Bilingual-_R2616": "2026-11-04T19:57:31Z",
 "workday:pattersoncompanies|wd501|pdco:/job/CA---Remote/IT-Project-Manager_R111850": "2026-11-05T23:36:02Z",
@@ -12736,6 +12737,7 @@
 "workday:rfcuny|wd108|rfcuny:/job/Bayside-New-York/CSTEP-Program-Coordinator_JR5145": "2026-11-04T19:57:31Z",
 "workday:rfcuny|wd108|rfcuny:/job/Bayside-New-York/CTE-Program-Coordinator---Film-and-Media-Production_JR5073": "2026-11-04T19:57:31Z",
 "workday:rfcuny|wd108|rfcuny:/job/Brooklyn-New-York/Project-Manager_JR5353": "2026-11-23T23:47:06Z",
+"workday:rfcuny|wd108|rfcuny:/job/Flushing-New-York/Temporary-Program-Coordinator_JR5420": "2026-12-05T23:59:21Z",
 "workday:rfcuny|wd108|rfcuny:/job/New-York-NY/Manager-of-Program-Operations---Focus-on-Educational-Organization-and-Support-to-Multilingual-ELLs_JR5121": "2026-11-12T19:50:00Z",
 "workday:rfcuny|wd108|rfcuny:/job/New-York-NY/Program-Operations-Assistant_JR4894": "2026-11-04T19:57:31Z",
 "workday:rfcuny|wd108|rfcuny:/job/New-York-NY/Program-Operations-Specialist_JR4215": "2026-11-04T19:57:31Z",
