@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 5266,
+"cursor": 12192,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -12778,6 +12778,7 @@
 "workday:structural|wd12|structuraltechnologiescareers:/job/Washington-DC/Project-Manager_JR-6824-2": "2026-11-04T19:57:31Z",
 "workday:stvinc|wd5|stv:/job/Empire-State-Building-New-York-New-York/Operational-Readiness--Activation---Transition--ORAT--Project-Manager---Aviation_JR5626": "2026-11-20T20:00:30Z",
 "workday:stvinc|wd5|stv:/job/Empire-State-Building-New-York-New-York/Project-Manager_JR5651": "2026-11-04T19:57:31Z",
+"workday:sunbeltrentals|wd1|sbcareers:/job/Remote-Arizona-USA-A/Assistant-Project-Manager--Load-Banks_2026-19389": "2026-12-09T03:40:58Z",
 "workday:sunbeltrentals|wd1|sbcareers:/job/Remote-Colorado-USA-C/Project-Manager_2026-15234": "2026-11-16T21:55:59Z",
 "workday:swinerton|wd1|swinerton_external_career:/job/New-York-NY/Project-Manager--Facility-Solutions_J18272-1": "2026-11-12T19:50:00Z",
 "workday:synchronyfinancial|wd5|university:/job/Cincinnati-West-Chester-Hub/AVP--Source-to-Pay---Project-Manager_2602927-2": "2026-11-04T19:57:31Z",

@@ -1,6 +1,21 @@
 {
  "jobs": [
   {
+   "key": "workday:sunbeltrentals|wd1|sbcareers:/job/Remote-Arizona-USA-A/Assistant-Project-Manager--Load-Banks_2026-19389",
+   "source": "workday",
+   "board": "sunbeltrentals|wd1|sbcareers",
+   "title": "Assistant Project Manager, Load Banks",
+   "company": "sunbeltrentals",
+   "location": "Remote Arizona USA A; Remote",
+   "url": "https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers/job/Remote-Arizona-USA-A/Assistant-Project-Manager--Load-Banks_2026-19389",
+   "remote_flag": false,
+   "posted_at": "2026-12-07T00:00:00Z",
+   "date_kind": "start_date",
+   "area": "Remote",
+   "first_seen": "2026-12-09T03:40:58Z",
+   "first_scan": false
+  },
+  {
    "key": "workday:baxter|wd1|baxter:/job/United-States-of-America---Remote/Implementation-Specialist_JR-213911-1",
    "source": "workday",
    "board": "baxter|wd1|baxter",
