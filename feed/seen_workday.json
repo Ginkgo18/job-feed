@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 11710,
+"cursor": 5174,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -6145,7 +6145,7 @@
 "workday:harry|wd3|hri": 1,
 "workday:hastingsdirect|wd3|broadbean_external": 3,
 "workday:haynesboone|wd5|haynesandboone": 1,
-"workday:hbglobal|wd108|hbmg": 1,
+"workday:hbglobal|wd108|hbmg": 2,
 "workday:hccfl|wd1|hccjobs": 1,
 "workday:hcsoftwareservices|wd1|dedalusjobs": 1,
 "workday:healthnowny|wd1|bluecross_blueshield_of_wny_neny": 1,
@@ -12649,6 +12649,8 @@
 "workday:hss|wd1|hss_careers:/job/New-York-NY/Operations-Associate_JR2026-106366": "2026-11-04T19:57:31Z",
 "workday:hss|wd1|hss_careers:/job/New-York-NY/Program-Associate-Office-of-Culture-and-Inclusion_JR2026-106075": "2026-11-23T23:47:06Z",
 "workday:hss|wd1|hss_careers:/job/New-York-NY/Program-Coordinator--Community-Benefit_JR2026-106520": "2026-11-04T19:57:31Z",
+"workday:hss|wd1|hss_careers:/job/New-York-NY/Program-Coordinator--Patient-Education_JR2026-106994-1": "2026-12-11T05:46:38Z",
+"workday:hss|wd1|hss_careers:/job/New-York-NY/Program-Coordinator--Service-Line-Education_JR2026-106993": "2026-12-11T05:46:38Z",
 "workday:humana|wd5|humana_external_career_site:/job/Remote-Nationwide/IT-Project-Manager-Cybersecurity_R-435371": "2026-11-05T19:52:16Z",
 "workday:humana|wd5|humana_external_career_site:/job/Remote-Nationwide/Project-Manager--Sponsorships---Experiential_R-434737": "2026-11-06T19:16:46Z",
 "workday:independencepetgroup|wd12|careers:/job/Remote-USA/Operations-Implementation-Specialist_JR103184": "2026-12-02T10:43:45Z",

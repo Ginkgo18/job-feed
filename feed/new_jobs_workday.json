@@ -1,6 +1,36 @@
 {
  "jobs": [
   {
+   "key": "workday:hss|wd1|hss_careers:/job/New-York-NY/Program-Coordinator--Service-Line-Education_JR2026-106993",
+   "source": "workday",
+   "board": "hss|wd1|hss_careers",
+   "title": "Program Coordinator, Service Line Education",
+   "company": "hss",
+   "location": "New York, NY",
+   "url": "https://hss.wd1.myworkdayjobs.com/hss_careers/job/New-York-NY/Program-Coordinator--Service-Line-Education_JR2026-106993",
+   "remote_flag": false,
+   "posted_at": "2026-12-04T05:46:38Z",
+   "date_kind": "workday_label",
+   "area": "New York area",
+   "first_seen": "2026-12-11T05:46:38Z",
+   "first_scan": false
+  },
+  {
+   "key": "workday:hss|wd1|hss_careers:/job/New-York-NY/Program-Coordinator--Patient-Education_JR2026-106994-1",
+   "source": "workday",
+   "board": "hss|wd1|hss_careers",
+   "title": "Program Coordinator, Patient Education",
+   "company": "hss",
+   "location": "New York, NY; Hybrid",
+   "url": "https://hss.wd1.myworkdayjobs.com/hss_careers/job/New-York-NY/Program-Coordinator--Patient-Education_JR2026-106994-1",
+   "remote_flag": false,
+   "posted_at": "2026-12-03T00:00:00Z",
+   "date_kind": "start_date",
+   "area": "New York area",
+   "first_seen": "2026-12-11T05:46:38Z",
+   "first_scan": false
+  },
+  {
    "key": "workday:acxiomllc|wd5|acxiomusa:/job/RemoteHomebased/Project-Manager_JR014780-1",
    "source": "workday",
    "board": "acxiomllc|wd5|acxiomusa",
