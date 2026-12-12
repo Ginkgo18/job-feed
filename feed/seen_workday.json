@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 11405,
+"cursor": 4909,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -6145,7 +6145,7 @@
 "workday:harry|wd3|hri": 1,
 "workday:hastingsdirect|wd3|broadbean_external": 3,
 "workday:haynesboone|wd5|haynesandboone": 1,
-"workday:hbglobal|wd108|hbmg": 2,
+"workday:hbglobal|wd108|hbmg": 3,
 "workday:hccfl|wd1|hccjobs": 1,
 "workday:hcsoftwareservices|wd1|dedalusjobs": 1,
 "workday:healthnowny|wd1|bluecross_blueshield_of_wny_neny": 1,
@@ -12594,6 +12594,7 @@
 "workday:fhi|wd1|fhi_360_external_career_portal:/job/US-REMOTE-DC/Project-Manager--Polio---GHS-Management_Requisition-2026201601": "2026-11-05T19:52:16Z",
 "workday:fortrea|wd1|fortrea:/job/Durham/Associate-Project-Coordinator--CPS_266610": "2026-11-06T19:16:46Z",
 "workday:fortrea|wd1|fortrea:/job/Durham/IRT-Project-Manager--Remote-US_266509": "2026-11-04T19:57:31Z",
+"workday:foundationccc|wd1|fccc-careers:/job/California-Remote/Project-Coordinator--Advancement_JR101416": "2026-12-12T05:45:45Z",
 "workday:fox|wd1|domestic:/job/New-York-New-York-USA/Associate-Project-Manager--Media-Production-Group_R50034192": "2026-11-04T20:14:04Z",
 "workday:fox|wd1|domestic:/job/New-York-New-York-USA/Broadcast---Media-Technology-Project-Manager_R50034140": "2026-11-04T20:14:04Z",
 "workday:fox|wd1|domestic:/job/New-York-New-York-USA/Program---Project-Manager--Human-Resources_R50033857": "2026-11-04T20:14:04Z",
