@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 10494,
+"cursor": 3941,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -12635,6 +12635,7 @@
 "workday:gsk|wd5|gskcareers:/job/USA---Pennsylvania---Upper-Providence/Project-Manager--Oncology-Medical-Strategy-and-Operations_451771": "2026-11-20T00:35:04Z",
 "workday:guggenheim|wd1|guggenheim_careers:/job/New-York-City-NY--US/Warehouse-Loan-Operations-Associate_14932": "2026-11-04T20:55:08Z",
 "workday:guidehouse|wd1|external:/job/US---Remote-Any-location/Agile-Project-Manager_40209": "2026-11-04T19:57:31Z",
+"workday:haemonetics|wd5|hae:/job/GB-Remote/Project-Manager---BloodTrack-Implementation_R11273-1": "2026-12-14T03:43:02Z",
 "workday:haemonetics|wd5|hae:/job/US-FL-Remote/Field-Implementation-Specialist----Tampa-Orlando--Florida---Field-role--travel-required-_R11197": "2026-11-09T22:15:08Z",
 "workday:haemonetics|wd5|hae:/job/US-FL-Remote/Field-Implementation-Specialist---TEG--Florida---Field-role--travel-required--_R11190": "2026-12-01T08:30:33Z",
 "workday:hcsc|wd1|hcsc_external:/job/National-Remote/Project-Coordinator---Work-From-Home_R0056502": "2026-11-18T20:24:29Z",

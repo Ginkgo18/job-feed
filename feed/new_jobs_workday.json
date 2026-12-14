@@ -1,6 +1,21 @@
 {
  "jobs": [
   {
+   "key": "workday:haemonetics|wd5|hae:/job/GB-Remote/Project-Manager---BloodTrack-Implementation_R11273-1",
+   "source": "workday",
+   "board": "haemonetics|wd5|hae",
+   "title": "Project Manager - BloodTrack Implementation",
+   "company": "haemonetics",
+   "location": "GB Remote",
+   "url": "https://haemonetics.wd5.myworkdayjobs.com/hae/job/GB-Remote/Project-Manager---BloodTrack-Implementation_R11273-1",
+   "remote_flag": false,
+   "posted_at": "2026-12-08T00:00:00Z",
+   "date_kind": "start_date",
+   "area": "Remote",
+   "first_seen": "2026-12-14T03:43:02Z",
+   "first_scan": false
+  },
+  {
    "key": "workday:icwgroup|wd5|icw:/job/San-Diego-CA/Business-Implementation-Analyst_JR101805",
    "source": "workday",
    "board": "icwgroup|wd5|icw",
