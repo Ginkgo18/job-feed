@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 3528,
+"cursor": 9533,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -6309,6 +6309,7 @@
 "workday:madisoncollege|wd5|jobsatmadisoncollege": 1,
 "workday:magellanhealth|wd5|magellan_health_careers": 3,
 "workday:magnateworldwide|wd5|mww": 1,
+"workday:mallinckrodt|wd5|mallinckrodtcareers": 1,
 "workday:marcum|wd1|marcumexperiencedcareers": 1,
 "workday:marel|wd3|marel": 1,
 "workday:marmon|wd5|marmon_careers": 1,
@@ -12822,6 +12823,8 @@
 "workday:vantagedc|wd1|vantage:/job/Remote---US/Technical-Project-Manager--OFCI-Procurement--NA_R25348": "2026-11-04T20:55:08Z",
 "workday:veitusa|wd503|veit:/job/Remote---Wyoming/Assistant-Project-Manager--Mission-Critical-_R-102454": "2026-11-04T19:57:31Z",
 "workday:verdantas|wd108|verdantas:/job/New-York-NY/Sustainability-Project-Manager_R-101405": "2026-12-11T09:10:05Z",
+"workday:vfc|wd5|kipling_careers:/job/USCA--USA--New-Jersey--Jersey-City---KIP/JanSport-Kipling-Eastpak--Marketing-Operations-Coordinator--Americas-_R-20261201-0032-2": "2026-12-15T13:52:21Z",
+"workday:walshgroup|wd12|walshgroup:/job/NY_New-York_218112/Project-Manager_JR17420": "2026-12-15T13:52:21Z",
 "workday:wellsky|wd1|wellskycareers:/job/Remote/Program-Coordinator---Healthcare_JR5431": "2026-11-23T23:47:06Z",
 "workday:welocalize|wd1|welocalize:/job/Asia-Remote/Project-Coordinator---Generative-AI-Data-Operations_R0008079": "2026-11-18T20:24:29Z",
 "workday:welocalize|wd1|welocalize:/job/Asia-Remote/Project-Coordinator---Generative-AI-Data-Operations_R0008097": "2026-11-26T21:25:21Z",
