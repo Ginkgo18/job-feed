@@ -5688,7 +5688,7 @@
 "workday:zrsmanagement|wd5|zrs_careers",
 "workday:zuehlke|wd3|zuhlke-careers"
 ],
-"cursor": 2739,
+"cursor": 8729,
 "dead": {
 "workday:21cf|wd1|domestic": 2,
 "workday:23andme|wd5|23": 3,
@@ -12715,6 +12715,7 @@
 "workday:nbtbancorp|wd12|nbt-b:/job/Norwich-New-York/Floating-Operations-Associate_JR5208": "2026-11-04T19:57:31Z",
 "workday:nb|wd1|nbcareers:/job/New-York-NY/Program-Associate---Private-Investment-Portfolios-and-Co-Investment---PIPCO---Infrastructure_R0012757": "2026-11-04T20:55:08Z",
 "workday:nelnet|wd1|mynelnet:/job/Remote/Implementation-Project-Manager-1_R23359": "2026-11-18T20:24:29Z",
+"workday:nortekinc|wd503|nortekdcc:/job/Remote---Georgia/Project-Manager--remote-_JR101490": "2026-12-16T08:29:10Z",
 "workday:onehealthineers|wd3|ijmhrms:/job/CEY-BO/SaaS-Implementation-Project-Manager_R-32033": "2026-11-19T20:27:52Z",
 "workday:onehealthineers|wd3|ijmhrms:/job/MLV-LB/Cross-Border-Mobility-Operations-Coordinator-NAM_R-31500": "2026-11-05T19:52:16Z",
 "workday:onehealthineers|wd3|shsjb:/job/APH-N/Enterprise-Project-Manager_R-31503": "2026-11-17T01:51:03Z",
@@ -12822,6 +12823,7 @@
 "workday:usbank|wd1|us_bank_careers:/job/Minneapolis-MN/Project-Manager-Jira-Initiative-Owner_2026-0034302-1": "2026-11-16T21:55:59Z",
 "workday:usbank|wd1|us_bank_careers:/job/New-York-NY/Infrastructure-Project-Finance---Underwriter-Project-Manager_2026-0034242": "2026-11-04T20:55:08Z",
 "workday:vantagedc|wd1|vantage:/job/Remote---US/Technical-Project-Manager--OFCI-Procurement--NA_R25348": "2026-11-04T20:55:08Z",
+"workday:vanteo|wd108|external_careers:/job/Office---Honduras/Administrative-Assistant---Program-Operations_JR100187": "2026-12-16T08:29:10Z",
 "workday:veitusa|wd503|veit:/job/Remote---Wyoming/Assistant-Project-Manager--Mission-Critical-_R-102454": "2026-11-04T19:57:31Z",
 "workday:verdantas|wd108|verdantas:/job/New-York-NY/Sustainability-Project-Manager_R-101405": "2026-12-11T09:10:05Z",
 "workday:vfc|wd5|kipling_careers:/job/USCA--USA--New-Jersey--Jersey-City---KIP/JanSport-Kipling-Eastpak--Marketing-Operations-Coordinator--Americas-_R-20261201-0032-2": "2026-12-15T13:52:21Z",
