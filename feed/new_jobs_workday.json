@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "key": "workday:atsg|wd108|xtiumcareers:/job/Pakistan---Remote/Project-Manager_JR100312",
+   "source": "workday",
+   "board": "atsg|wd108|xtiumcareers",
+   "title": "Project Manager",
+   "company": "atsg",
+   "location": "Pakistan - Remote; Remote",
+   "url": "https://atsg.wd108.myworkdayjobs.com/xtiumcareers/job/Pakistan---Remote/Project-Manager_JR100312",
+   "remote_flag": false,
+   "posted_at": "2026-12-15T00:00:00Z",
+   "date_kind": "start_date",
+   "area": "Remote",
+   "first_seen": "2026-12-16T05:52:44Z",
+   "first_scan": false,
+   "description": "The XTIUM global team is made up of a group of diverse and talented professionals who are all driven by the same goal: excellence and continuous improvement. We are all about embracing challenges, keeping the lines of communication open and working together. We take ownership of our work, focus on learning and growing and hold ourselves accountable to our colleagues and customers. Together, we strive to push boundaries, make an impact and inspire each other to reach our full potential.\u00a0\u00a0 \n Job Description: \n Here's a more detailed look at the responsibilities of the Project manager: \n Project Coordination: Lead internal and external project kick-offs\n Create and manage project plans and scope\n Monitor planning, budget, and quality\n Coordinate project teams including clients and third parties\n Client & Stakeholder Engagement: Serve as primary contact for clients and partners\n Provide regular updates and reports\n Ensure smooth handover to Client Support\n Process & Documentation: Maintain accurate documentation and administration\n Ensure compliance with ISO standards\n Identify and resolve bottlenecks\n Financial oversight: Manage invoicing and financial tracking suppliers\n Manage customer billing\n Evaluation & Aftercare: Conduct project evaluations\n Provide after-care and support post-installation\n \u00a0What Qualifies You \n The required skills and qualifications for the Project manager are:\n Skills & Competencies: Strong analytical and problem-solving skills\n Effective project management and planning abilities\n Able to manage multiple projects simultaneously\n Excellent communication (verbal and written) in English\n High emotional intelligence and interpersonal skills\n Team leadership and collaboration\n Client-focused mindset\n Accuracy and integrity\n Technical Knowledge: Excellent skills in Microsoft Office Suite and MS Project Software \n Familiarity with telecommunication systems and PABX\n Prince2 Foundation certification (preferred)\n Basic understanding of Evolve IP services and troubleshooting tools\n Knowledge of ISO27001 and procedures\u00a0\n Education & Experience: Bachelor\u2019s degree in IT or Computer Sciences \n Minimum 5 years of experience in project management\n PMP Certification highly desired \n Excellent client-facing communication skills. \n Key Performance Indicators: Service Delivery & On-time delivery\n Revenue to plan\n Cost to revenue\n Client satisfaction\n Number and severity of issues post-installation\n Knowledge transfer to Client Support & acceptance Client Support\n Up- & cross-sell success\n Completion of required XTIUM training before due dates\n Remote"
+  },
+  {
    "key": "workday:walshgroup|wd12|walshgroup:/job/NY_New-York_218112/Project-Manager_JR17420",
    "source": "workday",
    "board": "walshgroup|wd12|walshgroup",
@@ -183,21 +199,6 @@
    "date_kind": "start_date",
    "area": "Remote",
    "first_seen": "2026-12-10T02:53:26Z",
-   "first_scan": false
-  },
-  {
-   "key": "workday:sunbeltrentals|wd1|sbcareers:/job/Remote-Arizona-USA-A/Assistant-Project-Manager--Load-Banks_2026-19389",
-   "source": "workday",
-   "board": "sunbeltrentals|wd1|sbcareers",
-   "title": "Assistant Project Manager, Load Banks",
-   "company": "sunbeltrentals",
-   "location": "Remote Arizona USA A; Remote",
-   "url": "https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers/job/Remote-Arizona-USA-A/Assistant-Project-Manager--Load-Banks_2026-19389",
-   "remote_flag": false,
-   "posted_at": "2026-12-07T00:00:00Z",
-   "date_kind": "start_date",
-   "area": "Remote",
-   "first_seen": "2026-12-09T03:40:58Z",
    "first_scan": false
   }
  ]
